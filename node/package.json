@@ -5,6 +5,7 @@
 	},
 	"devDependencies": {
 		"@koffeine/eslint-config": "^50.3.0",
+		"@typescript-eslint/parser": "^8.75.0",
 		"eslint": "^10.17.0",
 		"globals": "^17.15.0",
 		"typescript": "^6.0.3"
